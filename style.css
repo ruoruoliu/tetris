@@ -1,0 +1,75 @@
+#playground {
+    display: flex;
+    justify-content: center;
+    background-color: #4d4d4d;
+}
+
+#sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 10px;
+    gap: 20px; /* 统一控制元素之间的间距 */
+}
+
+#next {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 1px;
+    background-color: #999; /* 网格线颜色 */
+    border: 3px solid green;
+    align-self: center;
+}
+
+#score {
+    margin: 0; /* 去掉默认的大边距 */
+}
+
+#best {
+    margin: 0; /* 去掉默认的大边距 */
+}
+
+#buttons {
+    display: flex;
+    flex-direction: column;
+}
+
+#buttons button {
+    margin: 10px;
+}
+
+/* 让格子有背景色，这样缝隙（gap）就会显示出底部的灰色，形成网格线 */
+#next > div, #scene > div {
+    background-color: white;
+}
+
+.block {
+    height: 20px;
+    width: 20px;
+}
+
+#scene {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: repeat(20, 1fr);
+    gap: 1px;
+    background-color: #999; /* 网格线颜色 */
+    border: 3px solid blue;
+    margin: 10px;
+    position: relative;
+}
+
+#end {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 50px;
+    width: 100px;
+    background-color: white;
+    border: 3px solid red;
+    text-align: center;
+    line-height: 50px;
+}
